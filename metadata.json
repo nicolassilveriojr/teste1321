@@ -1,0 +1,8 @@
+{
+  "name": "Aura Nails - Studio & Academy",
+  "description": "Plataforma completa para Nail Designers, incluindo agendamento interativo de horários, venda de cursos com checkout fictício completo, sorteios/sorteios ativos e um rico painel de controle administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
